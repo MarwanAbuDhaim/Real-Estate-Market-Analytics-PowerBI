@@ -13,14 +13,17 @@ A Power BI analytics report examining **16.91K property listings** across **24 c
 
 ### 1. Overview & Ratings
 Tracks core platform KPIs (16.91K listings, 7.63 average rating, 24 cities, 622.48 average nightly price) and compares average ratings across property types.
+
 ![Overview and Ratings](RealEstate_Overview.png)
 
 ### 2. Supply & Demand
 Compares listing volume across property categories (led by apartments and chalets) and cities (led by Riyadh and Jeddah), highlighting top demand patterns.
+
 ![Supply and Demand](Supply_Demand.png)
 
 ### 3. Pricing & Neighborhoods
 Evaluates average nightly rates by neighborhood, compares nightly price against rating performance, and identifies high-price/lower-rating improvement opportunities as well as high-value options.
+
 ![Pricing and Neighborhoods](Pricing_Neighborhoods.png)
 
 ---
