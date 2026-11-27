@@ -18,12 +18,12 @@ Tracks core platform KPIs (16.91K listings, 7.63 average rating, 24 cities, 622.
 ### 2. Supply & Demand
 Compares listing volume across property categories (led by apartments and chalets) and cities (led by Riyadh and Jeddah), highlighting top demand patterns.
 
-![Supply and Demand](Supply_Demand.png)
+![Supply and Demand](Supply%20&%20Demand.png)
 
 ### 3. Pricing & Neighborhoods
 Evaluates average nightly rates by neighborhood, compares nightly price against rating performance, and identifies high-price/lower-rating improvement opportunities as well as high-value options.
 
-![Pricing and Neighborhoods](Pricing_Neighborhoods.png)
+![Pricing and Neighborhoods](Pricing%20&%20Neighborhoods.png)
 
 ---
 
